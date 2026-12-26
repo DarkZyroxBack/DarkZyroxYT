@@ -1,0 +1,16 @@
+DARKZYROXYT — GITHUB-এ শুধু আপলোড করার নিয়ম (DEPLOY নয়)
+
+১) https://github.com/new খোলো।
+২) Repository name দাও: DarkZyroxYT
+৩) আপাতত Private রাখো এবং Create repository চাপো।
+৪) এই ZIP Extract করো।
+৫) File Explorer → View → Show → Hidden items ON করো। এতে .gitignore ও .env.example দেখা যাবে।
+৬) Extract করা DarkZyroxYT-GitHub-Upload folder খোলো। ভেতরের সব ফাইল ও folder select করো।
+৭) GitHub repository-তে Add file → Upload files চাপো। সব ফাইল drag-and-drop করো।
+৮) নিশ্চিত করো .gitignore এবং .env.example আছে, কিন্তু .env.local নেই।
+৯) Commit message দাও: Initial DarkZyroxYT project upload
+১০) Commit changes চাপো।
+
+এতেই GitHub upload শেষ। Vercel connect বা deploy করার দরকার নেই।
+
+সতর্কতা: নিজের আসল .env.local, Supabase secret key, YouTube API key বা password কখনো GitHub-এ upload করবে না। এই ZIP থেকে .env.local বাদ রাখা হয়েছে। .gitignore থাকলেও browser দিয়ে manually upload করলে secret file নিজে থেকে আটকায় না—তাই .env.local একেবারেই select করবে না।

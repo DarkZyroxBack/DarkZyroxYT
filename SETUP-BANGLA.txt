@@ -1,0 +1,23 @@
+DARKZYROXYT — নতুন করে চালু করার নিয়ম
+
+১) ZIP Extract করে নতুন folder তৈরি করো। পুরোনো folder-এর সঙ্গে মেশাবে না।
+২) Supabase SQL Editor খুলে supabase/schema.sql ফাইলের সব SQL একবারে Run করো।
+   এই একটিই SQL file লাগবে। আগের wallet-repair বা daily-wallet-fix SQL আর চালাবে না।
+   Existing user, resource ও wallet data delete হবে না।
+৩) START-DarkZyroxYT.bat ডাবল-ক্লিক করো।
+৪) Browser-এ http://localhost:3000 খুলবে।
+
+REWARD:
+Daily login = 50 coins (প্রতি 24 ঘণ্টায়)
+AFK = প্রতি সম্পূর্ণ 1 মিনিটে 10 coins (default unlimited)
+Discord invite visit = 200 coins (একবার, server-side 3-second timer)
+Linkvertise = Admin URL এবং reward সেট করবে; Owner approve করলে coins যোগ হবে।
+Redeem = Admin code তৈরি করবে; user একবার করে redeem করতে পারবে।
+
+OWNER EMAIL: darkzyrox5@gmail.com
+নিজের password Register-এ নিজে সেট করবে।
+
+সতর্কতা: .env.local-এ private keys আছে। ZIP কাউকে দেবে না এবং GitHub-এ .env.local upload করবে না।
+
+
+WALLET FIX: Wallet balance now loads using the signed-in user session and your RLS policies. It no longer requires SUPABASE_SERVICE_ROLE_KEY to show the user's own balance. Admin-only features still require SUPABASE_SECRET_KEY (or the legacy SUPABASE_SERVICE_ROLE_KEY) in .env.local.
