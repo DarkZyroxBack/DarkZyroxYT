@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+body {
+  background: #070b1d;
+  background-image:
+    radial-gradient(circle at 15% 0%, #3b1d7a66, transparent 45%),
+    radial-gradient(circle at 90% 10%, #0e749055, transparent 40%),
+    linear-gradient(#ffffff06 1px, transparent 1px), linear-gradient(90deg, #ffffff06 1px, transparent 1px);
+  background-size: auto, auto, 32px 32px, 32px 32px;
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+@layer components {
+  .card { @apply rounded-lg border-2 border-indigo-500/30 bg-[#0d1330]/90 p-5 shadow-[6px_6px_0_0_#02041099]; }
+  .btn, .btn-alt { @apply inline-flex items-center justify-center rounded-md border-b-4 border-blue-900 bg-gradient-to-r from-cyan-500 to-blue-600 px-4 py-2 font-bold text-white transition hover:brightness-110 active:translate-y-0.5 active:border-b-2 disabled:pointer-events-none disabled:opacity-40; }
+  .btn-alt { @apply border-purple-950 from-violet-600 to-purple-600; }
+  .btn-ghost { @apply inline-flex items-center justify-center rounded-md border border-indigo-400/40 px-3 py-1.5 text-sm hover:bg-indigo-500/20 disabled:opacity-40; }
+  .input { @apply w-full rounded-md border border-indigo-400/30 bg-[#080d24] px-3 py-2 outline-none focus:border-cyan-400; }
+  .title { @apply mb-4 text-2xl font-black uppercase tracking-wide text-cyan-300 [text-shadow:3px_3px_0_#3b0764]; }
+  .grid-cards { @apply grid gap-4 sm:grid-cols-2 lg:grid-cols-3; }
+  .table-wrap { @apply overflow-x-auto [&_table]:w-full [&_table]:text-sm [&_td]:border-t [&_td]:border-indigo-500/20 [&_td]:p-2 [&_th]:p-2 [&_th]:text-left [&_th]:text-cyan-300; }
+}
